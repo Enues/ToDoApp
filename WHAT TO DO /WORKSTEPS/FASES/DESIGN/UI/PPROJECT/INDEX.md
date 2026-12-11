@@ -8,7 +8,7 @@ this page is super simple
 
 ## CENTER
 ### at left
-** add task state **
+**add task state**
 inside it add task
 
 (in each one you can click again after adding and a window pops up and you can write description and it directly updates the component)

@@ -1,9 +1,9 @@
 # USER SERVICE
 ## CREATE USER
-**ONLY FOR ADMIN**
+**ONLY FOR ADMIN**\
 
 ## LOGIN
-** takes name and password and logs user in **
+**takes name and password and logs user in**\
 
 ## GET USER INFORMATION
 
